@@ -54,7 +54,7 @@ export default function App() {
 
   return (
     <div style={{ maxWidth: "600px", margin: "40px auto", fontFamily: "Arial" }}>
-      <h2>📝 Task Manager</h2>
+      <h2>📝 Task Manager for this one</h2>
       <p>Progress: {progress}%</p>
 
       <input
