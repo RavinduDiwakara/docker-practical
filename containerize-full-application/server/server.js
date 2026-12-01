@@ -5,8 +5,7 @@ const User = require("./user");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const MONGO_URL =
-  process.env.MONGO_URL || "mongodb://127.0.0.1:27017/dockerize_db";
+
 
 app.use(cors());
 app.use(express.json());
@@ -80,7 +79,7 @@ app.put("/api/users/:id", async (req, res) => {
 
 // Start the server after MongoDB connects
 mongoose
-  .connect(MONGO_URL)
+  .connect(process.env.MONGO_URL ||"mongodb://127.0.0.1:27017/dockerize_db")
   .then(() => {
     console.log("Connected to MongoDB");
 
